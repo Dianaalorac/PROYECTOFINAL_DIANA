@@ -118,4 +118,3 @@ id,cliente_id,edad,sexo,estado,tipo_seguro,prima_anual,suma_asegurada,siniestros
 117,1117,22,M,Veracruz,Gastos Médicos,9614.0,1000000.0,0,995967.0
 118,1118,36,F,Hidalgo,Vida,11321.0,500000.0,0,304821.0
 119,1119,45,M,CDMX,Vida,15648.0,1000000.0,0,818495.0
-120,1120,67,F,Puebla,Auto,15693.0,350000.0,0,429728.0
