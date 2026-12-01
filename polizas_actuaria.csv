@@ -1,5 +1,5 @@
 id,cliente_id,edad,sexo,estado,tipo_seguro,prima_anual,suma_asegurada,siniestros,ingreso_anual
-1,1001,58,M,Veracruz,Vida,10012.0,500000.0,1,1004834.0
+1,1,18,F,CDMX,Hogar,100000.0,900000.0,0,1004834.549
 2,1002,20,F,Puebla,Vida,9811.0,1500000.0,0,999796.0
 3,1003,32,F,Tlaxcala,Gastos Médicos,14231.0,1000000.0,0,314502.0
 4,1004,42,M,Tabasco,Vida,15891.0,750000.0,0,913844.0
