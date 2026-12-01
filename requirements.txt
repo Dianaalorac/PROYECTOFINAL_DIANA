@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+unidecode
+requests
+pandas
+pydantic
+matplotlib
